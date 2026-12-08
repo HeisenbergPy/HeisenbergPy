@@ -1,0 +1,25 @@
+{
+  "type": "normal",
+  "fileName": "profile-andeanx.svg",
+  "backgroundColor": "#0b0b0d",
+  "foregroundColor": "#f1e9e0",
+  "strongColor": "#e0894f",
+  "weakColor": "#9a958e",
+  "radarColor": "#e0894f",
+  "growingAnimation": true,
+  "contribColors": [
+    "#1c1b1e",
+    "#4a2c1c",
+    "#8a4d2a",
+    "#e0894f",
+    "#f3b27e"
+  ],
+  "l10n": {
+    "commit": "Commits",
+    "repo": "Repositorios",
+    "review": "Revisiones",
+    "pullreq": "Pull requests",
+    "issue": "Issues",
+    "contrib": "contribuciones"
+  }
+}
