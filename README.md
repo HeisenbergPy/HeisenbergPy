@@ -101,13 +101,6 @@ Junín. Trabajo Final de Geocomputación (PUCP, 2026-II).
 
 ---
 
-# **5. Actividad**
-
-<div align="center">
-<img src="profile-3d-contrib/profile-andeanx.svg" alt="Contribuciones en GitHub en 3D" width="100%">
-</div>
-
----
 
 <div align="center">
 <sub>El encabezado muestra el relieve de Yanacocha (Cajamarca) con el DEM Copernicus GLO-30 y las imágenes Landsat 5
