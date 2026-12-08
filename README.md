@@ -4,9 +4,9 @@
 
 <br>
 
-[![AndeanX](https://img.shields.io/badge/Founder-AndeanX-e0894f?style=for-the-badge&labelColor=0b0b0d)](https://andeanx.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-carl--gutierrez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b0b0d)](https://www.linkedin.com/in/carl-gutierrez/)
-[![PUCP](https://img.shields.io/badge/Ingenier%C3%ADa%20Geol%C3%B3gica-PUCP-f1e9e0?style=for-the-badge&labelColor=0b0b0d)](https://www.pucp.edu.pe)
+[![AndeanX](recursos/founder.svg)](https://andeanx.netlify.app)
+[![LinkedIn](recursos/linkedin.svg)](https://www.linkedin.com/in/carl-gutierrez/)
+[![PUCP](recursos/pucp.svg)](https://www.pucp.edu.pe)
 
 </div>
 
