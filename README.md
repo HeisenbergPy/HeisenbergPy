@@ -94,7 +94,7 @@ Junín. Trabajo Final de Geocomputación (PUCP, 2026-II).
 ![Leaflet](https://img.shields.io/badge/Leaflet-199900?logo=leaflet&logoColor=white)
 ![QGIS](https://img.shields.io/badge/QGIS-589632?logo=qgis&logoColor=white)
 ![ArcGIS Pro](https://img.shields.io/badge/ArcGIS%20Pro-2C7AC3)
-![ENVI](https://img.shields.io/badge/ENVI-0B5394)
+![ENVI](https://img.shields.io/badge/-ENVI-0B5394)
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?logo=blender&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
